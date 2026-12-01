@@ -203,6 +203,42 @@ header {
     background: transparent;
 }
 
+.btn-shopee {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border-radius: 30px;
+    background: var(--white);
+    border: 1px solid #DCE5EF;
+    color: var(--dark-blue);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-shopee:hover {
+    border-color: #EE4D2D;
+    box-shadow: 0 6px 18px rgba(238, 77, 45, 0.12);
+    transform: translateY(-2px);
+}
+
+.btn-shopee .shopee-logo {
+    width: auto;
+    height: 19px;
+    display: inline-block;
+    object-fit: contain;
+}
+
+.closing-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
 /* SECTION HEADING */
 .section-heading {
     text-align: center;
